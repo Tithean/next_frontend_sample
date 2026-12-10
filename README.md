@@ -3,7 +3,7 @@
 2. Next Routing | use hook
 3. Next Dynamic Route | Route handler
 4. Param | useSearchParam
-5. Proxy
+5. Proxy & Intercepting route and parallel route
 6. Data-table | Display, Filter, Sort, Pagination
 
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
