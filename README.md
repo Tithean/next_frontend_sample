@@ -1,3 +1,11 @@
+## Core Meterial Lesson
+1. Getting to know and set up shadcn UI
+2. Next Routing | use hook
+3. Next Dynamic Route | Route handler
+4. Param | useSearchParam
+5. Proxy
+6. Data-table | Display, Filter, Sort, Pagination
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
